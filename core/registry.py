@@ -1,0 +1,35 @@
+from blocks import (
+    image_basics,
+    color_space,
+    filtering,
+    edge_detection,
+    morphology,
+    camera_calibration,
+    undistortion,
+    perspective_transform,
+    feature_matching,
+    optical_flow,
+    segmentation,
+    object_detection,
+    face_recognition,
+    object_tracking,
+    autonomous_decision
+)
+
+BLOCKS = {
+    "1": ("Digital Image Basics & Pixel Operations", image_basics.run),
+    "2": ("Color Space Transformation", color_space.run),
+    "3": ("Noise Modeling & Filtering", filtering.run),
+    "4": ("Edge Detection Techniques", edge_detection.run),
+    "5": ("Morphological Operations", morphology.run),
+    "6": ("Camera Calibration", camera_calibration.run),
+    "7": ("Image Undistortion & Rectification", undistortion.run),
+    "8": ("Perspective & Homography Transformation", perspective_transform.run),
+    "9": ("Feature Detection & Tracking", feature_matching.run),
+    "10": ("Optical Flow & Motion Detection", optical_flow.run),
+    "11": ("Image Segmentation", segmentation.run),
+    "12": ("YOLO Object Detection (Inference)", object_detection.run),
+    "13": ("Dataset Creation & YOLO Training", face_recognition.run),
+    "14": ("TensorFlow Image Classification", object_tracking.run),
+    "15": ("Vision-Based Autonomous Decision Pipeline", autonomous_decision.run),
+}
